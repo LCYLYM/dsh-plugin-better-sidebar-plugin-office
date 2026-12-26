@@ -261,6 +261,50 @@
         "message": "dsh --profile headless --patch <REPAIR_OVERLAY> <REFINEMENT_PROMPT> exited with code 1"
       },
       "finished_at": "2026-10-12T02:05:10.274Z"
+    },
+    "0.4.0-alpha.2": {
+      "epoch": 1,
+      "history": [],
+      "lifetime_active_ms": 0,
+      "lifetime_attempts": 0,
+      "status": "BLOCKED_CONFIG",
+      "automatic_repair_used": false,
+      "attempts_used": 0,
+      "base_commit": "210055815b817f49fc8d75202a54678295463632",
+      "repair_dsh_version": "0.2.1-alpha.2",
+      "provider": "deepseek-official",
+      "model": "auto",
+      "route_fingerprint": "e3b3ba05dc17aaf6e7e9b09484aae5733da503811fb724d81f9b48d59edccb25",
+      "input_fingerprint": "f30f08a43037a7c19db42c4cacc978b68dce56d9e68465df2a795ca5423fa0e2",
+      "usage": {
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 0,
+        "sessionFiles": 1
+      },
+      "estimated_cny": {
+        "amount": null,
+        "band": "low_price",
+        "revision": "deepseek-public-2026-08-21",
+        "known": false
+      },
+      "active_ms": 241565,
+      "converge_message_sent": false,
+      "converge_message_due": false,
+      "limits": {
+        "max_tokens": 100000000,
+        "max_cny": 3,
+        "max_wall_minutes": 180,
+        "max_attempts": 6
+      },
+      "blocker": {
+        "code": "MODEL_PROVIDER_UNREACHABLE",
+        "message": "无法连接配置的模型 base URL。请检查 URL、DNS 和网络后手工重跑。"
+      },
+      "finished_at": "2026-12-26T13:27:22.938Z"
     }
   }
 }
