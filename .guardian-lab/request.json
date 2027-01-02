@@ -1,6 +1,6 @@
 {
   "scenario": "02-live-021-to-040rc2",
-  "guardian_ref": "7694b281c166fe431da089a1eb30273e5eb68810",
+  "guardian_ref": "8c221767fba8f225f18807c74f21bb59aa098602",
   "base_sha": "210055815b817f49fc8d75202a54678295463632",
   "baseline_version": "0.2.1-alpha.2",
   "target_version": "0.4.0-rc.2",
@@ -9,5 +9,5 @@
   "base_url": "https://kfccrazythursday.com/v1/chat/completions",
   "model": "deepseek-flash",
   "reasoning_effort": "high",
-  "run_tag": "wave3-office-02-live-021-to-040rc2"
+  "run_tag": "wave3-office-02-live-021-to-040rc2-iter2"
 }
