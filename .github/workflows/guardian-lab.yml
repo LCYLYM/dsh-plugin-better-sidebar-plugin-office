@@ -1,0 +1,17 @@
+name: Guardian v2 Sandbox Lab
+
+on:
+  push:
+    branches:
+      - guardian-v2-lab
+    paths:
+      - '.guardian-lab/request.json'
+
+permissions:
+  contents: read
+
+jobs:
+  lab:
+    uses: LCYLYM/dsh-plugin-compat-guardian/.github/workflows/guardian-lab.yml@8ea547c8fa9698c3fbb5db6bc5b70a1052ddf7b6
+    secrets:
+      guardian_test_api_key: ${{ secrets.GUARDIAN_TEST_API_KEY }}
