@@ -1,13 +1,13 @@
 {
-  "scenario": "01-replay-011-to-021",
-  "guardian_ref": "8ea547c8fa9698c3fbb5db6bc5b70a1052ddf7b6",
-  "base_sha": "6ca8150afbb355b24c7ba616f8fba25fb7c87594",
-  "baseline_version": "0.1.1-rc.2",
-  "target_version": "0.2.1-alpha.2",
+  "scenario": "02-live-021-to-040rc2",
+  "guardian_ref": "7694b281c166fe431da089a1eb30273e5eb68810",
+  "base_sha": "210055815b817f49fc8d75202a54678295463632",
+  "baseline_version": "0.2.1-alpha.2",
+  "target_version": "0.4.0-rc.2",
   "allow_immature": true,
   "localization": true,
   "base_url": "https://kfccrazythursday.com/v1/chat/completions",
   "model": "deepseek-flash",
   "reasoning_effort": "high",
-  "run_tag": "wave3-office-01-replay-011-to-021"
+  "run_tag": "wave3-office-02-live-021-to-040rc2"
 }
